@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #dbdbdb;
+    font-family: "Gabarito", sans-serif;
+}
+
+.img-container {
+    text-align: center;
+}
+
+.main-img {
+    border-radius: 50%;
+    margin-top: 3rem;
+}
+
+.main-header {
+    font-size: 48px;
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.main-subheading {
+    text-align: center;
+    
+}
+
+h1,h2,h3 {
+      font-family: "Cedarville Cursive", cursive;
+
+}
+
+.bio-section {
+    background-color: white;
+    width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    -webkit-box-shadow: -1px -1px 14px 2px #000000; 
+    box-shadow: -1px -1px 14px 2px #000000;
+}
+
+.bio-picture {
+    
+    width: 530px;
+}
+
+.bio-header {
+    text-align: center;
+    font-size: 36px;
+}
+
+.bio-list-item {
+    padding: 10px 0px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+}
